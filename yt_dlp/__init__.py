@@ -474,7 +474,7 @@ def validate_options(opts):
     if opts.ffmpeg_location is not None:
         opts.ffmpeg_location = expand_path(opts.ffmpeg_location)
 
-    if opts.user_agent is not None:
+    if False and opts.user_agent is not None:
         opts.headers.setdefault('User-Agent', opts.user_agent)
     if opts.referer is not None:
         opts.headers.setdefault('Referer', opts.referer)
